@@ -1,0 +1,44 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: tv-model
+    attributes:
+      label: TV model
+      placeholder: 65OLED851
+    validations:
+      required: true
+  - type: input
+    id: titan-os
+    attributes:
+      label: Titan OS version
+      description: TV settings → About.
+  - type: input
+    id: integration-version
+    attributes:
+      label: Integration version
+      placeholder: 1.1.0
+    validations:
+      required: true
+  - type: input
+    id: remote-firmware
+    attributes:
+      label: Remote firmware version
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Integration logs
+      description: >
+        Download them from the Remote web configurator. Remove anything private (pairing keys,
+        IP addresses if you prefer).
+      render: text
